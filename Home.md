@@ -1,4 +1,4 @@
-## [1. Danta Prerrequisites - AEM](Danta-Prerequisites---AEM)  
+## [1. Danta Prerrequisites](Danta-Prerequisites)  
 ## [2. AEM Implementation](aem-implementation.md)  
 ## [3. Display Templates](display-templates.md)  
 ## [4. Context Processors](context-processors.md)  
