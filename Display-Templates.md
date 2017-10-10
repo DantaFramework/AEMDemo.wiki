@@ -82,7 +82,7 @@ If
 Unless  
 ```
 {%#unless propertyName%} 
-	Content
+  Content
 {%/unless%} 
 ```
 	
@@ -90,18 +90,18 @@ For each
 
 ```
 {%#each propertyName%}  
-	List element: {%this%}    
-	List element property: {% this.propertyName %} 
-	or just {% propertyName%}  
-	@first – true if it is the first iteration.  
-	@last – true if it is the last iteration.  
+  List element: {%this%}    
+  List element property: {% this.propertyName %} 
+  or just {% propertyName%}  
+  @first – true if it is the first iteration.  
+  @last – true if it is the last iteration.  
 {%/each%}
 ```  
 	
 **Change context**  
 ```
 {%#with this.propertyName %} 
-	Inside propertyName context
+  Inside propertyName context
 {%/with%}
 ```  
 	
