@@ -63,4 +63,4 @@
 	
 9. Remember, this new property has been added dynamically to **ALL** requests making use of the Danta script engine. Play with this new property by rendering it inside some other components, such as the **title** component.  
 
-[Go back to the chapter](/context-processors.md)
+[Go back to Context Processor](./Context-Processors)
