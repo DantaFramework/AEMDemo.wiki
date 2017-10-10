@@ -1,5 +1,3 @@
-# Danta Prerequisites - AEM
-
 Danta runs inside an OSGI container, just like the one running behind the scenes of AEM (Apache Felix). In addition of having AEM running , you will need to add the following AEM packages/bundles:
 
 * ACS AEM Commons version 3.x
