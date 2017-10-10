@@ -33,12 +33,6 @@ Handlebars by default uses the delimiter {{ }} for its expressions. To avoid col
 </div>
 ```
 
-### [Exercise - Create a Page Component](display-templates/page-component.md)
-### [Exercise - Add the Parsys foundation component](display-templates/parsys.md)
-### [Exercise - Create a Title Component](display-templates/title-component.md)
-### [Exercise - Enhance the Title Component](display-templates/enhance-title-component.md)    
-
-
 ## Danta Display Template Syntax
 
 The templating language doesn’t allow you to write JavaScript or other directly within templates. Instead, it gives you minimal logic thanks to the use of helpers such as **if**, **with**, **unless**, **each** and some other expressions:
@@ -112,8 +106,5 @@ For each
 ```
 {% clientLibrary “categoryName1, categoryName2” type=“[css|js|categories]” cacheBuster=“[true|false]” minify=“[true|false]” %}
 ```
-
-
-### [Exercise - Create a Blog Component](display-templates/blog-component)  
 
 [Go back to home](./)
