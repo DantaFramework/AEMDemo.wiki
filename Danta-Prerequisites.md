@@ -1,6 +1,6 @@
 Danta runs inside an OSGI container, just like the one running behind the scenes of AEM (Apache Felix). In addition of having AEM running , you will need to add the following AEM packages/bundles:
 
-* ACS AEM Commons version 3.x
+* [ACS AEM Commons version 3.x](https://adobe-consulting-services.github.io/acs-aem-commons/)
 * [Danta AEM Base](https://github.com/DantaFramework/AEMBase)
 * [Danta API bundle](https://github.com/DantaFramework/API)
 * [Danta Core bundle](https://github.com/DantaFramework/Core)
