@@ -4,4 +4,4 @@ Danta for AEM implements the JSR-223 (Scripting for the Java Platform) and regis
 
 ![Untitled_Diagram__1_](https://github.com/DantaFramework/AEMDemo/blob/feature/packageshare/uploads/881b63d4702ffb0b0111e36c6e2e1036/Untitled_Diagram__1_.png)
 
-[Go back to index](./)
+[Go back to home](./)
