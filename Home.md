@@ -1,6 +1,6 @@
 ## [1. Danta Prerrequisites](Danta-Prerequisites)  
 ## [2. AEM Implementation](AEM-Implementation)  
-## [3. Display Templates](display-templates.md)  
+## [3. Display Templates](Display-Templates)  
 ## [4. Context Processors](Context-Processors)  
 ## [5. Contexts](contexts.md)  
 ## [6. Context Processor Execution](flow-control.md)  
