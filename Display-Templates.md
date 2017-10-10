@@ -1,5 +1,3 @@
-# Display Templates
-
 Web applications use **MVC** architectures to separate business logic from the presentation view. When working on a web application that involves a lot of JavaScript, or complex projects which involve large amounts of client side, HTML manipulation with JavaScript can be difficult to maintain. Display templates are logic-less templates used in Web Parts that use search technology to show the results of queries made to the search index.  
 
 Display Templates give structure to web applications by providing models with **key-value binding** and **custom events** that will notify of changes in data.
