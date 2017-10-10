@@ -69,4 +69,4 @@
 
 Note: A user context, like the one being shown here, may be used in **author** mode without running into problems. However, in **publish** mode it's preferred to have that information available on the client side, so you may cache your pages more efficiently.  
   
-[Go back to Context Processor](/Context-Processors)
+[Go back to Context Processor](./Context-Processors)
