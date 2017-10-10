@@ -42,4 +42,4 @@ This bundle includes the implementation for:
   
 ### [Exercise - Install Danta on your AEM instance](prerequisites/install.md)
 
-[Go back to home](../)
+[Go back to home](./)
