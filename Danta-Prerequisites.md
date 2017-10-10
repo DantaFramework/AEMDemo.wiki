@@ -39,7 +39,5 @@ This bundle includes the implementation for:
 * Context Processor Engine
 * DOM Processor Engine
 * Execution Context
-  
-### [Exercise - Install Danta on your AEM instance](prerequisites/install.md)
 
 [Go back to home](./)
