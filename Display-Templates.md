@@ -73,9 +73,9 @@ doesn’t escape HTML:
 If  
 ```
 {%#if propertyName%}   
-	Yes  
+  Yes  
 {%else%}   
-	No  
+  No  
 {%/if%}  
 ``` 
 		
