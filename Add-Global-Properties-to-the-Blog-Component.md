@@ -1,4 +1,4 @@
-So far, we've been extending from the **apps/danta/components/page/htmlbase** component. When working on a project is preferable to create a project specific base component, this will allow us to add common characteristics to all our components. After we create our own base component we'll add a global dialog to it and, and finally make all our components extend from the new base component.    
+So far, we've been extending from the **apps/danta/components/page/htmlbase** for page component and from **/apps/danta/components/section/base** for section component. When working on a project is preferable to create a project specific base component, this will allow us to add common characteristics to all our components. After we create our own base component we'll add a global dialog to it and, and finally make all our components extend from the new base component.    
 
 1. 	Add a new component under the **/apps/danta-training/components/page** folder, use the following properties and values:
 
