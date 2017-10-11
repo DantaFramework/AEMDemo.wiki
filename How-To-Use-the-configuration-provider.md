@@ -92,4 +92,4 @@ Until now, we've been extending the **base** component that comes with Danta bas
 5. The result should look like this:
   <img src="https://github.com/DantaFramework/AEMDemo/blob/feature/packageshare/uploads/8840d9ba194fa4dce82b2209629d1490/use-config-provider-001.png" width="700"/>  
 
-[Go back to Configuration Provider](./Config-Provider)
+[Go back to Configuration Provider](./Configuration-Provider)
