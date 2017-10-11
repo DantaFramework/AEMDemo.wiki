@@ -14,7 +14,7 @@ Context Processors allow code reuse. It's functionality should be abstracted as 
 
 	Property  | Old Value | New Value 
 	:---     | :--- | :---
-	xk_componentCategory | title | title, **date**    
+	xk_componentCategory | text | text, **date**    
 
 4. Reload **/editor.html/content/danta-demo.html**, see what happens to the content in the text component.
 
