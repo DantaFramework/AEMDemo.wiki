@@ -19,12 +19,13 @@ So far, we've been extending from the **apps/danta/components/page/htmlbase** fo
 
 4. Go to **/apps/dantademo/components/page/htmlbase/footer.html**, on line 3, replace the text with: 
 	
-	{%#if global.copyright%}
-	  {%global.copyright%}
-	{%else%}
-	  Copyright &copy; 2017 Tikal Technologies, Inc.
-	{%/if%}
-
+  ```html
+{%#if global.copyright%}
+    {%global.copyright%}
+{%else%}
+    Copyright &copy; 2017 Tikal Technologies, Inc.
+{%/if%}
+  ```
 Now, go to **/etc/designs/default/jcr:content/global**, you will see the value of copyright property.
 	
 Also, try rendering the **global.copyright** property from another component, such as the title component.  
