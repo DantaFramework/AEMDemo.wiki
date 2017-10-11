@@ -50,7 +50,7 @@
 	This creates a new context processor that will be triggered on **all Danta component requests** (scripts ending in **.d** ). The **process()** method is the code that will be executed. In this case we'll add a new property to the **Content Model**: the user making the requests.  
 
 6. Build and deploy the project by running the following maven command on the project root path:  
-	`mvn clean install -PautoInstallBundle`  
+	`mvn clean install -Pdeploy-aem-package`  
 	
 	This will build and deploy the bundle into the JCR. Sling will install the bundle into the OSGi container afterwards.  
 	
