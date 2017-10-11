@@ -78,9 +78,9 @@ This code will set the **date.lastModified** as "today" when the motification da
 
 4. Go to the **/apps/dantademo/components/section/text/xk.config** node and add/modify the following property:
 
-	Property  | Old Value | New Value 
-	:---     | :--- | :---
-	xk_componentCategory | component, content, design, page, styling, global, date | component, content, design, page, styling, global, date, **relative-date**  
+```html
+Add relative-date to one of the values of xk_componentCategory
+```
 
 5. Reload **/editor.html/content/danta-demo.html** and see the result.
  
