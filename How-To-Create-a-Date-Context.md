@@ -74,7 +74,7 @@ This creates a new context processor that will be triggered on component request
 6. Now, in **/apps/dantademo/components/section/title/xk.config** modify the following property:
 
 ```html
-Set the value of xk_componentCategory to **date**
+Set the value of xk_componentCategory to date
 ```  
 
 7. Reload **/editor.html/content/danta-demo.html** and see what happen to the title area.
