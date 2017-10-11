@@ -6,8 +6,7 @@ Danta implements an **accepts()** method in all its context processors. This met
 
 The accepts() method should be fast in execution. Remember that, even if the **process()** method is not run, the **accepts()** method will be executed on **every component request**.
 
-## [Exercise- Override the accepts() method ](flow-control/accepts-method.md)
-
+## [Example of How to Override the accepts() method](How-to-Override-the-accepts-method)
 
 Danta provides some other **Context Processor Abstracts** to help you with the decision on when to trigger a specific context processor:
 
