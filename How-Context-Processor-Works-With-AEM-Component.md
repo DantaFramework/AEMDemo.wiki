@@ -1,8 +1,33 @@
+The following example is applicable to both AEM section (or content) and page components.
+
 1. Take Predefine Layout - Danta component as an example: /apps/dantademo/components/section/predefinedlayoutdanta
 
-	```html 
-	<button type="button">Comment as {% content.user %} </button>  
-	```  
+```html 
+{%#if content.heading %}
+<h1>{%content.heading%}</h1>
+{%/if%}
+{%#if content.blurb %}
+<div>{%content.blurb%}</div>
+{%/if%}
+{%#if content.list %}
+    {%#if content.layout_List %}
+        {%> layout_List %}
+    {%/if%}
+    {%#if content.layout_Table %}
+        {%> layout_Table %}
+    {%/if%}
+    {%#if content.layout_Paragraph %}
+        {%> layout_Paragraph %}
+    {%/if%}
+{%/if%}
+{%#unless content.heading %}
+    {%#unless content.blurn %}
+        {%#unless content.layout_List %}
+            Test Danta Component
+        {%/unless%}
+    {%/unless%}
+{%/unless%}
+```  
 	The **content.user** property does not exist yet, but we'll add it dynamically using a **context processor**.    
 
 2. Reload the page to see how the button looks before the information is added by the **content processor**.
