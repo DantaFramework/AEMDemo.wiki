@@ -25,7 +25,7 @@ Only Properties on the closest member of the configuration hierarchy will be pre
 
 Properties and their Values on parent members of the hierarchy will be ignored, and will not be provided in the returned config.
 
-### [Exercise - Use the configuration provider](config-provider/use-config-provider.md)
+### [Example of How To Use the configuration provider](How-To-Use-The-Configuration-Provider)
 
 
 [Go back to home](./)
