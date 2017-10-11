@@ -52,7 +52,7 @@
 	This will build and deploy the bundle into the JCR. Sling will install it.  
 
 4. Go to the **/system/console** and make sure the bundle is working correctly.
-	http://localhost:4502/system/console/bundles/danta.aemdemo  
+	http://localhost:4502/system/console/bundles  
 
 5. Open the rendering script of your blog component and replace the bottom line (the button tag) with the following one:
 
