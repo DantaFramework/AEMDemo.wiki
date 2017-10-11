@@ -53,6 +53,8 @@ In /apps/dantademo/components/section/predefinedlayoutdanta, there's a node name
 
 In danta.aemdemo.contextprocessors.TestDantaDemoContextProcessor, on line 27, the value of Set<String> ANY_OFF is "predefinedlayout".
 
-That's how AEM section/page components invokes Danta's Context Processor.
+That's how AEM section/page components invokes Danta's context processor.
+
+**Please refer to other AEM section/page components and Danta's context processor for more examples. Remember that context processor can be reused via "xk_componentCategory"***
 
 [Go back to Context Processor](./Context-Processors)
