@@ -27,12 +27,15 @@ Handlebars by default uses the delimiter {{ }} for its expressions. To avoid col
 Extracted from: /apps/dantademo/components/page/home
 
 ```html
+<div class="container">
+    {%include "title" resourceType="dantademo/components/section/title"%}
+</div>
+
 <div class="container content">
     {%include "root" resourceType="wcm/foundation/components/responsivegrid"%}
 </div>
 <div class="container">
     <div class="alert alert-dark" role="alert">
-        <h1>Page Title: {%page.title%}</h1>
         <h3>Page properties</h3>
         <p>These properties are stored in {%page.path%}/jcr:content</p>
         <p>Content Model stored by Out-of-the-box Context Processor</p>
