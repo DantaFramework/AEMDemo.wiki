@@ -56,7 +56,7 @@
 	
 7. A new bundle should have been created called **aemdemo** in Apache Felix. Go to the **/system/console** and make sure the bundle has been installed and is working correctly. Check that the newly created context processor is available as a service.  
 
-	http://localhost:4502/system/console/bundles/danta.aemdemo  
+	http://localhost:4502/system/console/bundles  
 	
 8. Refresh your sample page and see how the **content.user** property is available in the **content model** and has now been rendered.  
 	<img src="https://github.com/DantaFramework/AEMDemo/blob/feature/packageshare/uploads/a838eba6c062b3c5c259acd769922772/user-context-processor-002.png" width="700"></img>
