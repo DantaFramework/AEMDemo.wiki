@@ -1,6 +1,6 @@
 The following example is applicable to both AEM section (or content) and page components.
 
-1. Take Predefine Layout - Danta component as an example: /apps/dantademo/components/section/predefinedlayoutdanta
+### Take Predefine Layout - Danta component as an example: /apps/dantademo/components/section/predefinedlayoutdanta
 
 ```html 
 {%#if content.heading %}
@@ -28,64 +28,31 @@ The following example is applicable to both AEM section (or content) and page co
     {%/unless%}
 {%/unless%}
 ```  
-	The **content.user** property does not exist yet, but we'll add it dynamically using a **context processor**.    
+The component's dialog has three main data
+* heading (textfield; content.heading)
+* blurb (textarea; content.blurb)
+* style (select option; not shown above)
 
-2. Reload the page to see how the button looks before the information is added by the **content processor**.
-	<img src="https://github.com/DantaFramework/AEMDemo/blob/feature/packageshare/uploads/beed2b043084e46aee634ad9c6f6104c/user-context-processor-001.png" width="700"></img>
-	
-3. Open the Danta project supplied by the training instructor.  
+In the above html codes, there are 3 extra data:
+* list (content.list)
+* layout_List (content.layout_List)
+* layout_Table (content.layout_Table)
+* layout_Paragraph (content.layout_Paragraph)
 
-4. Under the project folder **demobundle/src/main/java/danta/aemdemo/contextprocessors** create a new Java class file named **AddUserContextProcessor.java**  
+### Take a look at the context processor: danta.aemdemo.contextprocessors.TestDantaDemoContextProcessor (located in: demobundle/src/main/java/danta/aemdemo/contextprocessors)
 
-5.  Add the following code
+We see that content.list was created from a hardcoded JSONArray of JSONObject. In real life, this "list" can be data that read from a database somewhere.
 
-	```javascript
-  	package danta.aemdemo.contextprocessors;
+The "layout_{style}" is created from the value of "style" (in the dialog), prefixed by "layout_".
 
-	import danta.api.ContentModel;
-	import danta.api.ExecutionContext;
-	import danta.api.exceptions.ProcessException;
-	import danta.core.contextprocessors.AbstractContextProcessor;
-	import org.apache.felix.scr.annotations.Component;
-	import org.apache.felix.scr.annotations.Service;
-	import org.apache.jackrabbit.api.security.user.User;
-	import org.apache.sling.api.SlingHttpServletRequest;
-	import static danta.aem.Constants.SLING_HTTP_REQUEST;
+We also have a case where we might want to manipulate data based on some value comparison. For instance, on line 63, we check if the value of "heading" equals "test me", we prefix it with "My test me heading: " and subfix it with " ..."
 
-	@Component
-	@Service
-	public class AddUserContextProcessor 
-		extends AbstractContextProcessor {
+### So, how does the "Predefined Layout -Danta" component invokes danta.aemdemo.contextprocessors.TestDantaDemoContextProcessor context processor?
 
-		@Override
-		public void process(final ExecutionContext executionContext, final ContentModel contentModel) 
-			throws ProcessException {
+In /apps/dantademo/components/section/predefinedlayoutdanta, there's a node named: xk.config (/apps/dantademo/components/section/predefinedlayoutdanta/xk.config). This node has a property named "xk_componentCategory" (takes value of array of string). Right now one of its value is: "predefinedlayout".
 
-			try {
-				SlingHttpServletRequest request = (SlingHttpServletRequest) executionContext.get(SLING_HTTP_REQUEST);
-				User user = request.getResource().getResourceResolver().adaptTo(User.class);
-				contentModel.set("content.user", user.getID());
-			} catch (Exception e) {
-				throw new ProcessException(e);
-			}
-		}
-	}
-	```
-	
-	This creates a new context processor that will be triggered on **all Danta component requests** (scripts ending in **.d** ). The **process()** method is the code that will be executed. In this case we'll add a new property to the **Content Model**: the user making the requests.  
+In danta.aemdemo.contextprocessors.TestDantaDemoContextProcessor, on line 27, the value of Set<String> ANY_OFF is "predefinedlayout".
 
-6. Build and deploy the project by running the following maven command on the project root path:  
-	`mvn clean install -Pdeploy-aem-package`  
-	
-	This will build and deploy the bundle into the JCR. Sling will install the bundle into the OSGi container afterwards.  
-	
-7. A new bundle should have been created called **aemdemo** in Apache Felix. Go to the **/system/console** and make sure the bundle has been installed and is working correctly. Check that the newly created context processor is available as a service.  
-
-	http://localhost:4502/system/console/bundles  
-	
-8. Refresh your sample page and see how the **content.user** property is available in the **content model** and has now been rendered.  
-	<img src="https://github.com/DantaFramework/AEMDemo/blob/feature/packageshare/uploads/a838eba6c062b3c5c259acd769922772/user-context-processor-002.png" width="700"></img>
-	
-9. Remember, this new property has been added dynamically to **ALL** requests making use of the Danta script engine. Play with this new property by rendering it inside some other components, such as the **title** component.  
+That's how AEM section/page components invokes Danta's Context Processor.
 
 [Go back to Context Processor](./Context-Processors)
