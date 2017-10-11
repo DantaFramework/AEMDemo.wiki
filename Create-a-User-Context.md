@@ -59,7 +59,7 @@
 	```html
 	<button type="button">Comment as {% user.given-name %} {% user.last-name %} </button>  
 	```    
-	http://localhost:4502/crx/de/index.jsp#/apps/danta-training/components/section/blog/component.html  
+	http://localhost:4502/crx/de/index.jsp#/apps/dantademo/components/section/blog/component.html  
 
 5. Refresh your sample page and see how the new **context** has retrieved the information of the logged user (given and last name):
 
