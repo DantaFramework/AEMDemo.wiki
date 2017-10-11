@@ -75,7 +75,8 @@ public class AddDateContextProcessor
     }
 }
 ```  
-	This should inherit the configuration properties from the base component (notice the Mode.INHERIT parameter), so we can use it in all of our extended components. Using this method, we'll retrieve de dateFormat configuration property so we can use it as the format used for the date context, if it's not present, we'll use a default one (yyyy-MM-dd).
+
+This should inherit the configuration properties from the base component (notice the Mode.INHERIT parameter), so we can use it in all of our extended components. Using this method, we'll retrieve de dateFormat configuration property so we can use it as the format used for the date context, if it's not present, we'll use a default one (yyyy-MM-dd).
 
 4. Add a new property to our base component **xk-config** node:  
 
