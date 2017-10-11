@@ -92,4 +92,4 @@ return resourceType.startsWith("dantademo/components/section/predefinedlayoutdan
 
 8. Reload /editor.html/content/danta-demo.html and observe what happens in the footer.
 
-[Go back to the chapter](./Contexts)
+[Go back to Context Processor Execution](./Context-Processor-Execution)
