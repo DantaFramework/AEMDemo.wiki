@@ -1,12 +1,11 @@
-1. Create a new component under the **/apps/danta-training/components/section** folder. Use this properties:
+1. Copy & paste **/apps/dantademo/components/section/text** in the **/apps/dantademo/components/section** folder, and rename it /apps/dantademo/components/section/footer Use this properties:
 
 	Property  | Value
 	:---     | :---
 	Label | footer
 	Title | Footer Component
 	Super Type | danta/components/section/base
-	Group | Danta Training
-	Leave all other properties blank and save.
+	Group | Danta AEM Demo
 
 2. Rename the **footer.jsp** to **component.html**.  Replace the contents with the following:
 
@@ -15,7 +14,7 @@
     <p><small>{% global.copyright %}</small></p>
   ```
 
-3. Add the **footer** to your rendering component **/apps/danta-training/components/page/contentpage/content.html**
+3. Add the **footer** to your rendering component **/apps/dantademo/components/page/contentpage/content.html**
   ```html
     <p><b>Title:</b> {%page.jcr:title%}</p>
     <p><b>Template:</b> {%page.cq:template%}</p>
