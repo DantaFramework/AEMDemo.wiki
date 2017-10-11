@@ -1,12 +1,12 @@
-Until now, we've been extending the **base** component that comes with Danta base components. We want to use our own base component for section components, thus we can add additional configuration. We'll want to be able to inherit properties from the configuration node (**xk-config**), so we won't have to create such configurations every time we create a new component. We'll  also have the a single source for a common configuration, so all components will behaving in a appropriate manner. 
+Until now, we've been extending the **base** component that comes with Danta base components. We want to use our own base component for section components, thus we can add additional configuration. We'll want to be able to inherit properties from the configuration node (**xk.config**), so we won't have to create such configurations every time we create a new component. We'll  also have the a single source for a common configuration, so all components will behaving in a appropriate manner. 
 
 0. Copy the **/apps/danta/components/section/base** node.  
-  http://localhost:4502/crx/de/index.jsp#/apps/danta/components/section/base  
+  /apps/danta/components/section/base  
 
 1. Paste the component copied in the last step onto the **/apps/dantademo/components/section** folder.  
-  http://localhost:4502/crx/de/index.jsp#/apps/danta-training/components/section  
+  /apps/dantademo/components/section  
 
-2. Modify the **Resource Supertype** from the **blog** and the **title** components:  
+2. Modify the **Resource Supertype** from the **text** and the **title** components:  
 
 	Property  | Old Value | New Value
 	:---     | :---  | :---
