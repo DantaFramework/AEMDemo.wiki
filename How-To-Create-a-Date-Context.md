@@ -77,6 +77,6 @@ public class AddDateContextProcessor
 Set the value of xk_componentCategory to **date**
 ```  
 
-5. Reload **/editor.html/content/danta-demo.html** and see what happen to the title area.
+7. Reload **/editor.html/content/danta-demo.html** and see what happen to the title area.
 
 [Go back to Context Processor Execution](./Context-Processor-Execution)
