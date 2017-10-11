@@ -25,4 +25,4 @@ Context Processors allow code reuse. It's functionality should be abstracted as 
 5. Refresh your sample page and see how the **date.lastModified** property is available in the title component **content model** and has now been rendered.
   <img width="700" src="https://github.com/DantaFramework/AEMDemo/blob/feature/packageshare/uploads/b3db66b99bce6f7b86b7060e1ff6bf55/reuse-001.png"/>  
 
-[Go back to the chapter](/flow-control.md)
+[Go back to Context Processor Execution](./Context-Processor-Execution)
