@@ -49,9 +49,9 @@ We also have a case where we might want to manipulate data based on some value c
 
 ### So, how does the "Predefined Layout -Danta" component invokes danta.aemdemo.contextprocessors.TestDantaDemoContextProcessor context processor?
 
-In /apps/dantademo/components/section/predefinedlayoutdanta, there's a node named: xk.config (/apps/dantademo/components/section/predefinedlayoutdanta/xk.config). This node has a property named "xk_componentCategory" (takes value of array of string). Right now one of its value is: "predefinedlayout".
+In /apps/dantademo/components/section/predefinedlayoutdanta, there's a node named: **xk.config** (/apps/dantademo/components/section/predefinedlayoutdanta/xk.config). This node has a property named **xk_componentCategory** (takes value of array of string). Right now one of its value is: **predefinedlayout**.
 
-In danta.aemdemo.contextprocessors.TestDantaDemoContextProcessor, on line 27, the value of Set<String> ANY_OFF is "predefinedlayout".
+In **danta.aemdemo.contextprocessors.TestDantaDemoContextProcessor**, on line 27, the value of **Set<String> ANY_OFF** is **predefinedlayout**.
 
 That's how AEM section/page components invokes Danta's context processor.
 
