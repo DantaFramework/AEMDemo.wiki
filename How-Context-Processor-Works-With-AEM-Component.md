@@ -1,4 +1,4 @@
-1. Go back to your blog component script. Add the following line at the bottom:
+1. Take Predefine Layout - Danta component as an example: /apps/dantademo/components/section/predefinedlayoutdanta
 
 	```html 
 	<button type="button">Comment as {% content.user %} </button>  
