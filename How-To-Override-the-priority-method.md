@@ -86,4 +86,4 @@ Until now, we have created **context processors** without paying too much attent
  
 	We can be sure that the AddRelativeDateContextProcessor is being run **after** the AddDateContextProcessor, since it is overwriting it's values.  See how the title is still showing the date in the usual format.
 
-[Go back to the chapter](/priority.md)
+[Go back to Context Processor Priority](./Context-Processor-Priority)
