@@ -62,19 +62,12 @@ We'll add another context as just as we did before. However, we want to make use
 	
 	This will build and deploy the bundle into the JCR. Sling will install it afterwards.  
 
-4. Replace the **/apps/danta-training/components/section/blog/component.html**  contents with the following script:
+4. Replace the **/apps/dantademo/components/section/title/component.html**  contents with the following script:
 
-	```html
-    <h3>{%property "content.title" defaultValue="New blog entry" %}</h3>
-    <p>
-        {%{ content.text }%}
-        
-        
-        <small>Last modification: {%date.lastModified%}</small>
-    </p>
-    
-    <button type="button">Comment as {% user.given-name %} {% user.last-name %} </button>  
-	```	
+```html
+<h1>${page.title}</h1>
+<div><small>Last modification: {%date.lastModified%}</small></div>
+```	
 
 5. Reload the sample page. Notice how the **date** context is not available. This is because the **blog** component is not part of the **date** category.  
   <img src="https://github.com/DantaFramework/AEMDemo/blob/feature/packageshare/uploads/b820c7bf362b649cfafbace4bd914811/date-context-001.png" width="600"/>  
