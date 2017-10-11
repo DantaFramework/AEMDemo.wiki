@@ -86,7 +86,6 @@ public class AddDateContextProcessor
   
   http://localhost:4502/crx/de/index.jsp#/apps/dantademo/components/section/base/xk.config  
   
-5. The result should look like this:
-  <img src="https://github.com/DantaFramework/AEMDemo/blob/feature/packageshare/uploads/8840d9ba194fa4dce82b2209629d1490/use-config-provider-001.png" width="700"/>  
+5. Reload **/editor.html/content/danta-demo.html** and see how the date format looks like.
 
 [Go back to Configuration Provider](./Configuration-Provider)
