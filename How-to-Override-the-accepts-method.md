@@ -26,7 +26,7 @@
   ```
 Reload /editor.html/content/danta-demo.html
 
-4. Add context processor in demobundle/src/main/java/danta/aemdemo/contextprocessors
+4. Add the context processor below to demobundle/src/main/java/danta/aemdemo/contextprocessors in your Danta maven project
 
 ```javascript
 package danta.aemdemo.contextprocessors;
