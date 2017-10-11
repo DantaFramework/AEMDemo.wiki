@@ -4,56 +4,56 @@ We'll add another context as just as we did before. However, we want to make use
 
 2.  Add the following code
 
-	```javascript
-    package danta.aemdemo.contextprocessors;
+```javascript
+package danta.aemdemo.contextprocessors;
 
-    import com.google.common.collect.Sets;
-    import danta.core.contextprocessors.AbstractCheckComponentCategoryContextProcessor;
-    import danta.api.ContentModel;
-    import danta.api.ExecutionContext;
-    import danta.api.exceptions.ProcessException;
-    import org.apache.felix.scr.annotations.Component;
-    import org.apache.felix.scr.annotations.Service;
-    import org.apache.sling.api.SlingHttpServletRequest;
+import com.google.common.collect.Sets;
+import danta.core.contextprocessors.AbstractCheckComponentCategoryContextProcessor;
+import danta.api.ContentModel;
+import danta.api.ExecutionContext;
+import danta.api.exceptions.ProcessException;
+import org.apache.felix.scr.annotations.Component;
+import org.apache.felix.scr.annotations.Service;
+import org.apache.sling.api.SlingHttpServletRequest;
 
-    import java.util.GregorianCalendar;
-    import java.util.Set;
-    import java.text.DateFormat;
-    import java.text.SimpleDateFormat;
-    import org.apache.sling.api.resource.ValueMap;
+import java.util.GregorianCalendar;
+import java.util.Set;
+import java.text.DateFormat;
+import java.text.SimpleDateFormat;
+import org.apache.sling.api.resource.ValueMap;
 
-    import static danta.Constants.*;
-    import static danta.aem.Constants.*;
+import static danta.Constants.*;
+import static danta.aem.Constants.*;
 
-    @Component
-    @Service
-    public class AddDateContextProcessor
-            extends AbstractCheckComponentCategoryContextProcessor {
+@Component
+@Service
+public class AddDateContextProcessor
+        extends AbstractCheckComponentCategoryContextProcessor {
 
-        @Override
-        public Set<String> anyOf() {
-            return Sets.newHashSet("date");
-        }
+    @Override
+    public Set<String> anyOf() {
+        return Sets.newHashSet("date");
+    }
 
-        @Override
-        public void process(final ExecutionContext executionContext, final ContentModel contentModel)
-                throws ProcessException {
-            try {
-                final SlingHttpServletRequest request = (SlingHttpServletRequest) executionContext.get(SLING_HTTP_REQUEST);
-                final ValueMap props = request.getResource().getValueMap();
+    @Override
+    public void process(final ExecutionContext executionContext, final ContentModel contentModel)
+            throws ProcessException {
+        try {
+            final SlingHttpServletRequest request = (SlingHttpServletRequest) executionContext.get(SLING_HTTP_REQUEST);
+            final ValueMap props = request.getResource().getValueMap();
 
-                DateFormat dateFormat = new SimpleDateFormat("yyyy-MM-dd");
-                GregorianCalendar lastModified = (GregorianCalendar) props.get("jcr:lastModified");
+            DateFormat dateFormat = new SimpleDateFormat("yyyy-MM-dd");
+            GregorianCalendar lastModified = (GregorianCalendar) props.get("jcr:lastModified");
 
-                dateFormat.setCalendar(lastModified);
-                contentModel.set("date.lastModified",dateFormat.format(lastModified.getTime()));
+            dateFormat.setCalendar(lastModified);
+            contentModel.set("date.lastModified",dateFormat.format(lastModified.getTime()));
 
-            } catch (Exception e) {
-                throw new ProcessException(e);
-            }
+        } catch (Exception e) {
+            throw new ProcessException(e);
         }
     }
-	```
+}
+```
 	
 	This creates a new context processor that will be triggered on component requests containing the **date** category (in the xk.config node).  
 
