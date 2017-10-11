@@ -28,35 +28,31 @@ Reload /editor.html/content/danta-demo.html
 
 4. Add context processor in demobundle/src/main/java/danta/aemdemo/contextprocessors
 
-	```javascript
-	package danta.aemdemo.contextprocessors;
-	
-	import danta.aem.Constants;
-	import danta.api.ContentModel;
-	import danta.api.ExecutionContext;
-	import danta.api.exceptions.ProcessException;
-	import danta.core.contextprocessors.AbstractContextProcessor;
-	import org.apache.felix.scr.annotations.Component;
-	import org.apache.felix.scr.annotations.Service;
-	import org.apache.jackrabbit.api.security.user.User;
-	import org.apache.sling.api.SlingHttpServletRequest;
-	import static danta.aem.Constants.SLING_HTTP_REQUEST;
+```javascript
+package danta.aemdemo.contextprocessors;
 
-	@Component
-	@Service
-	public class UserContextProcessor
-        extends AbstractContextProcessor {
+import danta.aem.Constants;
+import danta.api.ContentModel;
+import danta.api.ExecutionContext;
+import danta.api.exceptions.ProcessException;
+import danta.core.contextprocessors.AbstractContextProcessor;
+import org.apache.felix.scr.annotations.Component;
+import org.apache.felix.scr.annotations.Service;
+import org.apache.jackrabbit.api.security.user.User;
+import org.apache.sling.api.SlingHttpServletRequest;
+
+import static danta.aem.Constants.SLING_HTTP_REQUEST;
+
+@Component
+@Service
+public class UserContextProcessor extends AbstractContextProcessor {
 
     @Override
     public boolean accepts (final ExecutionContext executionContext) {
         final SlingHttpServletRequest request=(SlingHttpServletRequest) executionContext.get(Constants.SLING_HTTP_REQUEST);
         final String resourceType=request.getResource().getResourceType();
 
-        if (resourceType.startsWith("dantademo/components/section/home")) {
-            return true;
-        }
-
-        return false;
+        return resourceType.startsWith("dantademo/components/section/footer");
     }
 
     @Override
@@ -80,8 +76,20 @@ Reload /editor.html/content/danta-demo.html
             throw new ProcessException(e);
         }
     }
-	}	
-	```
+}
+```
+5. Now, go to **/apps/dantademo/components/section/predefinedlayoutdanta/component.html** and add the following code at the top of the file, then reload /editor.html/content/danta-demo.html
+```html
+<p><strong>Logged as:{%user.id%}</strong></p>
+```
 
+6. Finally, go to **danta.aemdemo.contextprocessors.UserContextProcessor**, change line 24 to 
+```javascript
+return resourceType.startsWith("dantademo/components/section/predefinedlayoutdanta");
+```
 
-[Go back to the chapter](/flow-control.md)
+7. Run maven install (**mvn clean install -Pdeploy-aem-package***)
+
+8. Reload /editor.html/content/danta-demo.html
+
+[Go back to the chapter](./Contexts)
