@@ -55,7 +55,7 @@ public class AddDateContextProcessor
 }
 ```
 	
-	This creates a new context processor that will be triggered on component requests containing the **date** category (in the xk.config node).  
+This creates a new context processor that will be triggered on component requests containing the **date** category (in the xk.config node).  
 
 3. Build and deploy the project by running the following maven command:  
 	`mvn clean install -Pdeploy-aem-package`  
