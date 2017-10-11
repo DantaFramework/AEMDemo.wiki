@@ -90,6 +90,6 @@ return resourceType.startsWith("dantademo/components/section/predefinedlayoutdan
 
 7. Run maven install (**mvn clean install -Pdeploy-aem-package***)
 
-8. Reload /editor.html/content/danta-demo.html
+8. Reload /editor.html/content/danta-demo.html and observe what happens in the footer.
 
 [Go back to the chapter](./Contexts)
