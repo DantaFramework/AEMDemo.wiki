@@ -4,5 +4,5 @@
 ## [4. Context Processors](Context-Processors)  
 ## [5. Contexts](Contexts)  
 ## [6. Context Processor Execution](Context-Processor-Execution)  
-## [7. Configuration Provider](config-provider.md)
+## [7. Configuration Provider](Configuration Provider)
 ## [8. Context Processor Priority](priority.md)
