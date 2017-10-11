@@ -1,5 +1,3 @@
-# Create a Date Context
-
 We'll add another context as just as we did before. However, we want to make use of it only when needed. We want to control **when** the context processor should be run. We'll use the **Abstract Check Component Category ContextProcessor** to help us with this decision.
 
 1. Reopen the Danta project. Under the project folder **src/main/java/danta/aemdemo/contextprocessors/** create a new Java class file named **AddDateContextProcessor.java**  
