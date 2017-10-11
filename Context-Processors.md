@@ -18,8 +18,6 @@ For example you can add content to an existing property (e.g. the author writes 
 
 Another way to think about this concept is to image an assembly line. Products come unfinished (1) from a different department (e.g. the repository) but must be completed before they're shown in the presentation layer. Context Processors act as modular assemblers, they may add, remove or modified the contents of the unfinished product (2). More than one context processor may be executed for a given product (3). After appropiate Context Processors have been triggered for a specific product (the content model),  the content model is ready for show (the presentation layer) (4). As you can see, Context Processors are a dynamic and powerful way to manipulate any property in a transient way (not storing to the repository) prior to using it in e.g. a component script.
 
-## [Example of how to Add User Context Processor](Add-User-Context-Processor)
-
-## [Example of how to Create a User Context](Create-a-User-Context)
+## [How Context Processor Works With AEM Component](How-Context-Processor-Works-With-AEM-Component)
 
 [Go back to home](./)
