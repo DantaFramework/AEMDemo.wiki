@@ -10,7 +10,7 @@
 	
 3. Open the Danta project supplied by the training instructor.  
 
-4. Under the project folder **demobundle/src/main/java/danta.aemdemo/contextprocessors** create a new Java class file named **AddUserContextProcessor.java**  
+4. Under the project folder **demobundle/src/main/java/danta/aemdemo/contextprocessors** create a new Java class file named **AddUserContextProcessor.java**  
 
 5.  Add the following code
 
