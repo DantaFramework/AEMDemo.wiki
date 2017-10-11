@@ -94,7 +94,7 @@
 	The **accepts()** method will let the context processor to be run only when the resourceType starts with **danta-training/components/section/blog**. This means that, currently, the **blog** component is the only one that fulfills this requirement.  
 
 7.  Build and deploy the project by running the following maven command:  
-	`mvn clean install -Pdeploy-felix`  
+	`mvn clean install -Pdeploy-aem-package`  
 
 8. Reload the sample page and notice how the **footer** does not have access to the **user** context anymore. The context processor is no longer running for this component.
 	<img src="https://github.com/DantaFramework/AEMDemo/blob/feature/packageshare/uploads/fd226798cc19f862b530cb2c778df663/accepts-method-002.png" width="700"></img>
