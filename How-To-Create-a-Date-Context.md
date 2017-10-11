@@ -65,23 +65,18 @@ public class AddDateContextProcessor
 4. Replace the **/apps/dantademo/components/section/title/component.html**  contents with the following script:
 
 ```html
-<h1>${page.title}</h1>
+<h1>{%page.title%}</h1>
 <div><small>Last modification: {%date.lastModified%}</small></div>
 ```	
 
-5. Reload the sample page. Notice how the **date** context is not available. This is because the **blog** component is not part of the **date** category.  
-  <img src="https://github.com/DantaFramework/AEMDemo/blob/feature/packageshare/uploads/b820c7bf362b649cfafbace4bd914811/date-context-001.png" width="600"/>  
+5. Reload **/editor.html/content/danta-demo.html** and see what happen to the title area.
 
-6. Copy the **xk.config** from the **/apps/danta/components/section/base** component. Paste into the blog component root node.
-  http://localhost:4502/crx/de/index.jsp#/apps/danta/components/section/base/xk.config  
+6. Now, in **/apps/dantademo/components/section/title/xk.config** modify the following property:
 
-4. Go to the **/apps/danta-training/components/section/blog/xk.config** node and add modify the following property:
+```html
+Set the value of xk_componentCategory to **date**
+```  
 
-	Property  | Old Value | New Value 
-	:---     | :--- | :---
-	xk_componentCategory | component, content, design, page, styling, global | component, content, design, page, styling, global, **date**  
-
-4. Refresh your sample page and see how the *date.lastModified* property is available in the *content model* and has now been rendered.
-  <img width="600" src="https://github.com/DantaFramework/AEMDemo/blob/feature/packageshare/uploads/6011ff2da28a7c7e00b9b2b78b434279/date-context-002.png"/>  
+5. Reload **/editor.html/content/danta-demo.html** and see what happen to the title area.
 
 [Go back to Context Processor Execution](./Context-Processor-Execution)
