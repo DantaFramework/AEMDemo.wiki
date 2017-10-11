@@ -47,7 +47,7 @@
 	This will create a new structure inside the **content model**, we call this structure a **context**.  **Properties** inside a **content model** are organized into **contexts**.  The newly created **user context** contains information about the user accessing the pages.
 
 3. Build and deploy the project by running the following maven command:  
-	`mvn clean install -PautoInstallBundle`
+	`mvn clean install -Pdeploy-aem-package`
 	
 	This will build and deploy the bundle into the JCR. Sling will install it.  
 
