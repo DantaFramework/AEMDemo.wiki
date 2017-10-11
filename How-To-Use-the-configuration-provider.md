@@ -1,5 +1,3 @@
-# Use the configuration provider
-
 Until now, we've been extending the **base** component that comes with Danta base components. We want to use our own base component for section components, thus we can add additional configuration. We'll want to be able to inherit properties from the configuration node (**xk-config**), so we won't have to create such configurations every time we create a new component. We'll  also have the a single source for a common configuration, so all components will behaving in a appropriate manner. 
 
 0. Copy the **/apps/danta/components/section/base** node.  
@@ -94,4 +92,4 @@ Until now, we've been extending the **base** component that comes with Danta bas
 5. The result should look like this:
   <img src="https://github.com/DantaFramework/AEMDemo/blob/feature/packageshare/uploads/8840d9ba194fa4dce82b2209629d1490/use-config-provider-001.png" width="700"/>  
 
-[Go back to the chapter](/config-provider.md)
+[Go back to Configuration Provider](./Config-Provider)
