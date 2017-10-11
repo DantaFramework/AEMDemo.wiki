@@ -84,7 +84,7 @@ public class AddDateContextProcessor
     dateFormat  |  String   | MM-dd-YY
 
   
-  http://localhost:4502/crx/de/index.jsp#/apps/dantademo/components/section/base/xk.config  
+  /apps/dantademo/components/section/base/xk.config  
   
 5. Reload **/editor.html/content/danta-demo.html** and see how the date format looks like.
 
