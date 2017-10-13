@@ -19,6 +19,6 @@ Currently the Danta templating framework comes with the following predefined con
 * **design**: a context tied to the typical AEM design mode. This is a broader context than content, but not as broad as global. See the AEM documentation for a better understanding of design mode.
 * **list**: this context relates to components that create lists; such as components that use a multi-field.
 
-### [Example for how to Add Global Properties to the Blog Component](Add-Global-Properties-to-the-Blog-Component)
+### [Example for how to Add Global Properties](Add-Global-Properties)
 
 [Go back to Home](./)
